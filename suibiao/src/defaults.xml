@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Library>
+  <Tier name="实物" type="实物" />
+  <Tier name="ppt纯文本" type="PPT纯文本">
+    <Tag name="提示类" key="7" />
+    <Tag name="强调类" />
+    <Tag name="提示类＋强调类" />
+    <Tag name="归纳类" />
+  </Tier>
+  <Tier name="动图" type="视频">
+    <Tag name="动画gif" />
+    <Tag name="真人gif" />
+  </Tier>
+  <Tier name="学生话语" type="学生话语">
+    <Tag name="提问" />
+  </Tier>
+  <Tier name="助教声音" type="助教声音">
+    <Tag name="回答" key="4" />
+    <Tag name="提问" />
+    <Tag name="过渡语" />
+    <Tag name="游戏导入语" />
+  </Tier>
+  <Tier name="图片" type="图像">
+    <Tag name="图" key="8" />
+    <Tag name="二维码" />
+    <Tag name="图＋二维码" />
+  </Tier>
+  <Tier name="动画视频" type="视频">
+    <Tag name="卡通形象" />
+    <Tag name="场景" key="9" />
+    <Tag name="开场动画" />
+    <Tag name="片尾视频" />
+  </Tier>
+  <Tier name="教师声音" type="教师声音">
+    <Tag name="讲解" key="1" />
+    <Tag name="提问" key="2" />
+    <Tag name="有意沉默" key="3" />
+    <Tag name="称赞" />
+    <Tag name="结束语" />
+    <Tag name="导入语" />
+    <Tag name="画外音" />
+    <Tag name="打招呼" />
+    <Tag name="回答" />
+    <Tag name="过渡语" />
+    <Tag name="指令" />
+    <Tag name="布置作业" />
+  </Tier>
+  <Tier name="音乐" type="音频">
+    <Tag name="场景音乐" />
+    <Tag name="游戏背景音乐" />
+  </Tier>
+  <Tier name="手势" type="教师体态">
+    <Tag name="指示型" key="5" />
+    <Tag name="象征型" />
+  </Tier>
+  <Tier name="表情" type="教师体态">
+    <Tag name="喜悦" />
+    <Tag name="微笑" key="6" />
+    <Tag name="疑惑" />
+  </Tier>
+  <Tier name="批注符号" type="批注符号">
+    <Tag name="圆圈" />
+    <Tag name="正误判断" />
+  </Tier>
+  <Tier name="头部动作" type="教师体态">
+    <Tag name="点头" />
+    <Tag name="摇头" />
+  </Tier>
+  <Tier name="表格" type="图像" />
+  <Tier name="真人出镜" type="视频">
+    <Tag name="实景" />
+  </Tier>
+  <Tier name="音效" type="音频">
+    <Tag name="转场" />
+  </Tier>
+</Library>
