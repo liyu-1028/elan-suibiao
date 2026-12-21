@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<preferences xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/Prefs_v1.1.xsd">
+  <pref key="LayoutManager.VisibleMultiTierViewer">
+    <String>mpi.eudico.client.annotator.viewer.TimeLineViewer</String>
+  </pref>
+  <pref key="MultiTierViewer.ActiveTierName">
+    <String>实物</String>
+  </pref>
+  <prefList key="MultiTierViewer.HiddenTiers" />
+  <prefGroup key="TierColors">
+    <pref key="实物">
+      <Object class="java.awt.Color">160,160,90</Object>
+    </pref>
+    <pref key="动画视频">
+      <Object class="java.awt.Color">90,0,0</Object>
+    </pref>
+    <pref key="图片">
+      <Object class="java.awt.Color">0,0,90</Object>
+    </pref>
+    <pref key="表格">
+      <Object class="java.awt.Color">0,160,160</Object>
+    </pref>
+    <pref key="真人出镜">
+      <Object class="java.awt.Color">160,90,160</Object>
+    </pref>
+    <pref key="ppt纯文本">
+      <Object class="java.awt.Color">0,90,0</Object>
+    </pref>
+    <pref key="音效">
+      <Object class="java.awt.Color">0,160,90</Object>
+    </pref>
+    <pref key="助教声音">
+      <Object class="java.awt.Color">90,0,160</Object>
+    </pref>
+    <pref key="批注符号">
+      <Object class="java.awt.Color">160,90,90</Object>
+    </pref>
+    <pref key="教师声音">
+      <Object class="java.awt.Color">0,160,0</Object>
+    </pref>
+    <pref key="表情">
+      <Object class="java.awt.Color">160,0,160</Object>
+    </pref>
+    <pref key="音乐">
+      <Object class="java.awt.Color">90,160,0</Object>
+    </pref>
+    <pref key="手势">
+      <Object class="java.awt.Color">160,90,0</Object>
+    </pref>
+    <pref key="学生话语">
+      <Object class="java.awt.Color">0,90,160</Object>
+    </pref>
+    <pref key="动图">
+      <Object class="java.awt.Color">90,90,0</Object>
+    </pref>
+    <pref key="头部动作">
+      <Object class="java.awt.Color">90,160,160</Object>
+    </pref>
+  </prefGroup>
+  <prefList key="MultiTierViewer.TierOrder">
+    <String>实物</String>
+    <String>ppt纯文本</String>
+    <String>动图</String>
+    <String>学生话语</String>
+    <String>助教声音</String>
+    <String>图片</String>
+    <String>动画视频</String>
+    <String>教师声音</String>
+    <String>音乐</String>
+    <String>手势</String>
+    <String>表情</String>
+    <String>批注符号</String>
+    <String>头部动作</String>
+    <String>表格</String>
+    <String>真人出镜</String>
+    <String>音效</String>
+  </prefList>
+</preferences>
